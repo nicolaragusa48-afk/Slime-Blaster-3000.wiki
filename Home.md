@@ -1,6 +1,6 @@
 # 🎮 Slime Blaster 3000 - Wiki Ufficiale
-
-Benvenuto nella documentazione di **Slime Blaster 3000**, uno sparatutto arcade sviluppato in Python con Pygame Zero!
+ 
+Benvenuto nella documentazione di **Slime Blaster 3000**, un##  arcade sviluppato in Python con Pygame Zero!
 
 ---
 
