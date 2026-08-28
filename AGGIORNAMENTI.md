@@ -4,7 +4,8 @@
 > aggiungere suoni per: 
 > * attacco;
 > * click sui tasti dello shop;
-> * quando si vince o si perde.
+> * quando si vince o si perde;
+> * musica di sottofondo.
 
 ***
 
