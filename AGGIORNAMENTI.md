@@ -1,6 +1,6 @@
 # AGGIORNAMENTI
 
-## v1.0.4:
+## v1.2.0:
 > aggiungere suoni per: 
 > * attacco;
 > * click sui tasti dello shop;
