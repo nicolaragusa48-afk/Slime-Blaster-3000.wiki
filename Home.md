@@ -20,7 +20,7 @@ Benvenuto nella documentazione di **Slime Blaster 3000**, un##  arcade sviluppat
 1. **Livelli e Nemici**: In ogni livello affronti una serie di Slime. Sconfiggendoli ottieni monete, pozioni e aumenti il tuo attacco.
 2. **Boss di Fine Livello**: Una volta pulita la mappa dagli Slime, affronterai il Boss. Più sali di livello, più il Boss diventa forte!
 3. **Lo Shop**: Tra un livello e l'altro puoi usare i punti accumulati per comprare potenziamenti per il Razzo (Danno EXTRA, Vita EXTRA, Ricompensa doppia e Ricarica Vita).
-4. **Fine Gioco**: Il gioco si completa superando con successo tutti e **10 i livelli**.
+4. **Fine Gioco**: Il gioco si completa superando con successo tutti e 10 i livelli, e ti mastra il record migliore.
 
 ---
 
